@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edisto Island Roots — A Living Family Heritage Archive</title>
+  <meta
+    name="description"
+    content="A cinematic family heritage archive dedicated to our grandmother's lineage on Edisto Island, South Carolina — Peter's Point Plantation, Juno (Maria), our great-grandfather's documented history, and the Great Migration."
+  />
+
+  <!-- Google Fonts: Cinzel (display), Cormorant Garamond (accent quotes), Lora (large-print readable body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="text-size-normal">
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main story</a>
+
+  <!-- Subtle Paper Grain Texture Layer -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top Navigation & Reading Comfort Bar -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a href="#top" class="brand-mark" aria-label="Edisto Island Heritage Home">
+        <span class="brand-crest" aria-hidden="true">&#10022;</span>
+        <span class="brand-text">
+          <span class="brand-title">Edisto Island Heritage</span>
+          <span class="brand-subtitle">Peter&rsquo;s Point &bull; South Carolina</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#lineage">Lineage</a>
+        <a href="#gallery">Photo Archive</a>
+        <a href="#studio">Audiobook Studio</a>
+        <a href="#records">Verified Records</a>
+      </nav>
+
+      <div class="text-size-controls" role="group" aria-label="Reading text size">
+        <span class="size-label">Text Size:</span>
+        <button type="button" class="size-btn is-active" data-size="normal" aria-pressed="true" title="Standard large print">A</button>
+        <button type="button" class="size-btn" data-size="large" aria-pressed="false" title="Larger print">A+</button>
+        <button type="button" class="size-btn" data-size="xlarge" aria-pressed="false" title="Extra-large print">A++</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================
+         1. HERO SECTION — Full-Bleed Parallax with Lowcountry Sepia/Moss Overlay
+         ================================================================ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div
+        class="hero-bg"
+        id="hero-parallax"
+        style="background-image: url('./assets/images/peters-point-elevation.jpg');"
+        role="img"
+        aria-label="Historic architectural elevation of Peter's Point Plantation on Edisto Island, South Carolina"
+      ></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow reveal">Dedicated to Our Grandmother</p>
+        <h1 id="hero-heading" class="hero-title reveal">
+          Written in the Field
+          <span class="hero-title-sub">Our Lineage on Edisto Island, South Carolina</span>
+        </h1>
+
+        <blockquote class="hero-quote reveal">
+          &ldquo;From the tidal marshes of Peter&rsquo;s Point to the northern roads of the Great Migration, every name remembered is a lantern kept burning.&rdquo;
+        </blockquote>
+
+        <div class="hero-actions reveal">
+          <a href="#lineage" class="btn btn-gold">Walk the Timeline</a>
+          <a href="#gallery" class="btn btn-outline-light">Explore the Photo Archive</a>
+          <button type="button" class="btn btn-moss" id="hero-play-jazz-btn">
+            <span class="btn-icon" aria-hidden="true">&#9835;</span>
+            <span>Listen to &ldquo;Written In The Field&rdquo;</span>
+          </button>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>Scroll gently to read</span>
+          <span class="scroll-arrow">&#8595;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         INTRODUCTORY DEDICATION BANNER
+         ================================================================ -->
+    <section class="dedication-band" aria-label="Family Dedication">
+      <div class="container dedication-inner reveal">
+        <div class="ornament-rule" aria-hidden="true">
+          <span></span><em>&#10022;</em><span></span>
+        </div>
+        <p class="dedication-text">
+          This living archive gathers our family&rsquo;s documented history on <strong>Edisto Island, South Carolina</strong> &mdash;
+          honoring our maternal roots at <strong>Peter&rsquo;s Point Plantation</strong>, the enduring memory of <strong>Juno (Maria)</strong>,
+          our <strong>great-grandfather&rsquo;s</strong> remarkable documented life, the courage of the <strong>Great Migration</strong>,
+          and the living circle of family keeping these stories whole today.
+        </p>
+        <div class="ornament-rule" aria-hidden="true">
+          <span></span><em>&#10022;</em><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. LINEAGE & CHRONOLOGICAL TIMELINE
+         ================================================================ -->
+    <section class="section section-parchment" id="lineage" aria-labelledby="lineage-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Generations Across the Lowcountry</p>
+          <h2 id="lineage-heading" class="section-title">Lineage &amp; Chronological Timeline</h2>
+          <p class="section-lead">
+            Follow the thread of our family story from the Sea Islands of nineteenth-century South Carolina to our modern family reunions and archival discoveries.
+          </p>
+        </header>
+
+        <!-- Key Lineage Overview Cards -->
+        <div class="lineage-pillars reveal">
+          <article class="pillar-card">
+            <span class="pillar-tag">Maternal Roots</span>
+            <h3>Edisto Island &amp; Peter&rsquo;s Point</h3>
+            <p>
+              Anchored on Edisto Island in Charleston County, South Carolina &mdash; the Sea Island home tied to
+              <strong>Isaac Jenkins Mikell (1808&ndash;1881)</strong> and our ancestor <strong>Juno</strong>, later documented in historical records as <strong>Maria</strong>.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">Documented Record</span>
+            <h3>Our Great-Grandfather</h3>
+            <p>
+              Raised alongside I.J. Mikell&rsquo;s son as brothers, he served during the Civil War and later received a
+              <strong>Confederate pension signed by I.J. Mikell</strong>, preserved in the South Carolina State Archives.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">Living Keepers</span>
+            <h3>Present-Day Stewards</h3>
+            <p>
+              Carried forward through the <strong>Edisto Island family reunion</strong> attended by <strong>Jordan</strong>,
+              the treasured <strong>family book held by Justin &amp; Laura</strong>, and the historical research compiled by <strong>Uncle Stephen</strong>.
+            </p>
+          </article>
+        </div>
+
+        <!-- Vertical Heirloom Timeline -->
+        <ol class="timeline" aria-label="Chronological Family History">
+          <!-- Era 1 -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span>I</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">1808 &ndash; 1881</span>
+                <span class="timeline-place">Edisto Island, South Carolina</span>
+              </div>
+              <h3 class="timeline-title">Peter&rsquo;s Point Plantation, I.J. Mikell &amp; Juno (Maria)</h3>
+              <p>
+                Our maternal lineage reaches back to the Sea Island landscape of <strong>Edisto Island, South Carolina</strong>,
+                at <strong>Peter&rsquo;s Point Plantation</strong>, the estate of planter <strong>Isaac Jenkins Mikell (1808&ndash;1881)</strong>.
+                Within this history stands our ancestor <strong>Juno</strong> &mdash; later documented in written records as <strong>Maria</strong>.
+              </p>
+              <p>
+                Though historical plantation ledgers often recorded only fragments of the lives of enslaved and formerly enslaved women,
+                remembering both names &mdash; <em>Juno</em> and <em>Maria</em> &mdash; bridges oral family memory with archival documentation,
+                ensuring her presence remains at the heart of our family tree.
+              </p>
+            </div>
+          </li>
+
+          <!-- Era 2 -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span>II</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">1860s &ndash; Postbellum Era</span>
+                <span class="timeline-place">South Carolina Archives</span>
+              </div>
+              <h3 class="timeline-title">Our Great-Grandfather: Raised as Brothers &amp; The Signed Pension</h3>
+              <p>
+                Growing up on Edisto Island, our <strong>great-grandfather</strong> was raised alongside Isaac Jenkins Mikell&rsquo;s son as brothers.
+                During the upheaval of the <strong>American Civil War</strong>, he served alongside him through the conflict.
+              </p>
+              <p>
+                In the years that followed, he received a <strong>Confederate pension signed personally by I.J. Mikell</strong> &mdash;
+                a rare, tangible paper trail documented in the <strong>South Carolina Department of Archives and History</strong>.
+                That signed record confirms our family&rsquo;s direct historical connection to Peter&rsquo;s Point and preserves our great-grandfather&rsquo;s name in the state&rsquo;s permanent archives.
+              </p>
+            </div>
+          </li>
+
+          <!-- Era 3 -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span>III</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">Early &ndash; Mid 20th Century</span>
+                <span class="timeline-place">South Carolina to the North</span>
+              </div>
+              <h3 class="timeline-title">The Great Migration: Both Mom&rsquo;s and Dad&rsquo;s Families</h3>
+              <p>
+                Like millions of Southern Black families seeking safety, dignity, education, and economic opportunity in the twentieth century,
+                <strong>both Mom&rsquo;s and Dad&rsquo;s families</strong> made the courageous journey of the <strong>Great Migration</strong>.
+              </p>
+              <p>
+                They carried the warmth, culinary traditions, faith, and resilience of the Lowcountry into new northern neighborhoods &mdash;
+                planting new roots while passing down the stories of Edisto Island around kitchen tables so the next generations would always know where they came from.
+              </p>
+            </div>
+          </li>
+
+          <!-- Era 4 -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span>IV</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">Present Day</span>
+                <span class="timeline-place">Edisto Island &amp; Across Generations</span>
+              </div>
+              <h3 class="timeline-title">Reunion, The Family Book &amp; Living Research</h3>
+              <p>
+                Today, the circle comes back home. Our family&rsquo;s living heritage continues through the
+                <strong>Edisto Island family reunion</strong> &mdash; proudly attended by <strong>Jordan</strong> &mdash;
+                walking the same moss-draped island roads our ancestors knew.
+              </p>
+              <p>
+                Our written history is safeguarded in the <strong>family book held by Justin &amp; Laura</strong>,
+                and enriched by the <strong>verified archival research links gathered by Uncle Stephen</strong> &mdash;
+                now brought together here in one enduring, accessible home for our grandmother and every generation after her.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. HISTORIC PHOTO GALLERY & LIGHTBOX + 2 FAMILY UPLOAD SLOTS
+         ================================================================ -->
+    <section class="section section-moss" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-header section-header-light reveal">
+          <p class="section-eyebrow">Visual Keepsakes &amp; Archival Plates</p>
+          <h2 id="gallery-heading" class="section-title">Historic Photo Gallery</h2>
+          <p class="section-lead">
+            Tap or click any framed photograph below to open it full-screen, zoom in on details, and read its archival note.
+          </p>
+        </header>
+
+        <!-- Primary 6 Archival Plates -->
+        <div class="gallery-grid" id="archival-gallery">
+          <figure class="photo-card reveal" data-gallery-index="0">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of Peter's Point Plantation Elevation">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/peters-point-elevation.jpg"
+                  alt="Historic architectural elevation of Peter's Point Plantation on Edisto Island, South Carolina"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">Peter&rsquo;s Point Plantation</span>
+              <h3>Architectural Elevation</h3>
+              <p>The historic Lowcountry house at Peter&rsquo;s Point on Edisto Island, associated with Isaac Jenkins Mikell (1808&ndash;1881).</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card reveal" data-gallery-index="1">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of Peter's Point Plantation Exterior">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/peters-point-exterior.jpg"
+                  alt="Exterior view of Peter's Point Plantation framed by live oaks and Spanish moss"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">Edisto Island, SC</span>
+              <h3>Peter&rsquo;s Point Grounds &amp; Live Oaks</h3>
+              <p>The moss-draped live oak landscape surrounding Peter&rsquo;s Point Plantation in Charleston County.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card reveal" data-gallery-index="2">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of Historic Edisto Island Family Heritage">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/hutchinson-family.jpg"
+                  alt="Historic Sea Island family portrait from Edisto Island, South Carolina"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">Sea Island Lineage</span>
+              <h3>Edisto Island Community &amp; Families</h3>
+              <p>Honoring the multi-generational families of Edisto Island who built enduring communities after emancipation.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card reveal" data-gallery-index="3">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of South Carolina Confederate Pension Record Example">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/confederate-pension-example.jpg"
+                  alt="Example of a historic South Carolina Confederate pension archival document"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">SC State Archives</span>
+              <h3>South Carolina Pension Record</h3>
+              <p>Archival example reflecting the format of South Carolina Confederate pension files like our great-grandfather&rsquo;s record signed by I.J. Mikell.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card reveal" data-gallery-index="4">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of Edisto Island Tidal Marsh">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/edisto-marsh.jpg"
+                  alt="Golden hour over the tidal salt marsh of Edisto Island, South Carolina"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">Lowcountry Landscape</span>
+              <h3>The Edisto Island Salt Marsh</h3>
+              <p>Tidal creeks, cordgrass, and golden light across the Sea Island waters that shaped generations of our family.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card reveal" data-gallery-index="5">
+            <button type="button" class="photo-trigger" aria-label="Open larger view of Archival Parchment Ledger">
+              <span class="photo-frame">
+                <img
+                  src="./assets/images/parchment-document.jpg"
+                  alt="Antique Lowcountry parchment document texture representing preserved historical records"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+              </span>
+            </button>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">Archival Study</span>
+              <h3>Preserved Papers &amp; Family Memory</h3>
+              <p>Representing the letters, ledgers, and family books &mdash; including the book held by Justin &amp; Laura &mdash; that keep our names alive.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 2 Optional Private Family Scan Upload Slots -->
+        <div class="family-uploads-wrap reveal">
+          <div class="uploads-header">
+            <p class="section-eyebrow">Private Family Keepsake Slots</p>
+            <h3>Add Your Own Family Photographs &amp; Scans</h3>
+            <p>
+              These two frames stay completely private on your device (never uploaded to any server).
+              Choose a photo from your computer or phone to preview it right inside the archive.
+            </p>
+          </div>
+
+          <div class="uploads-grid">
+            <!-- Slot 1: SC Pension Family Scan -->
+            <figure class="photo-card photo-card-upload" data-gallery-index="6" data-upload-slot="pension">
+              <button type="button" class="photo-trigger" aria-label="Open larger view of Great-Grandfather's SC Pension Copy">
+                <span class="photo-frame">
+                  <img
+                    id="upload-preview-pension"
+                    src="./assets/images/sc-pension-family.jpg"
+                    alt="Private family scan slot for our great-grandfather's South Carolina Confederate pension copy"
+                    loading="lazy"
+                  />
+                  <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+                </span>
+              </button>
+              <figcaption class="photo-caption">
+                <span class="photo-tag">Private Family Scan &bull; Slot 1</span>
+                <h3>Our Great-Grandfather&rsquo;s SC Pension Copy</h3>
+                <p>Add your private scan of the South Carolina pension document signed by I.J. Mikell, or drop it into <code>./assets/images/sc-pension-family.jpg</code>.</p>
+                <div class="upload-actions">
+                  <label class="btn btn-gold btn-sm upload-label">
+                    <span>Add Family Photo</span>
+                    <input
+                      type="file"
+                      accept="image/*"
+                      class="sr-only family-photo-input"
+                      data-slot="pension"
+                      data-default-src="./assets/images/sc-pension-family.jpg"
+                    />
+                  </label>
+                  <button type="button" class="btn btn-outline-light btn-sm reset-upload-btn" data-slot="pension" hidden>
+                    Reset Frame
+                  </button>
+                </div>
+                <p class="upload-status" id="upload-status-pension" aria-live="polite"></p>
+              </figcaption>
+            </figure>
+
+            <!-- Slot 2: Edisto Island Family Reunion Photo -->
+            <figure class="photo-card photo-card-upload" data-gallery-index="7" data-upload-slot="reunion">
+              <button type="button" class="photo-trigger" aria-label="Open larger view of Edisto Island Family Reunion Photo">
+                <span class="photo-frame">
+                  <img
+                    id="upload-preview-reunion"
+                    src="./assets/images/reunion-placeholder.jpg"
+                    alt="Private family photo slot for the Edisto Island family reunion attended by Jordan"
+                    loading="lazy"
+                  />
+                  <span class="photo-zoom-badge" aria-hidden="true">View Larger &#128269;</span>
+                </span>
+              </button>
+              <figcaption class="photo-caption">
+                <span class="photo-tag">Private Family Photo &bull; Slot 2</span>
+                <h3>Edisto Island Family Reunion</h3>
+                <p>Add a cherished photograph from the Edisto Island family reunion attended by Jordan, or drop it into <code>./assets/images/reunion-placeholder.jpg</code>.</p>
+                <div class="upload-actions">
+                  <label class="btn btn-gold btn-sm upload-label">
+                    <span>Add Family Photo</span>
+                    <input
+                      type="file"
+                      accept="image/*"
+                      class="sr-only family-photo-input"
+                      data-slot="reunion"
+                      data-default-src="./assets/images/reunion-placeholder.jpg"
+                    />
+                  </label>
+                  <button type="button" class="btn btn-outline-light btn-sm reset-upload-btn" data-slot="reunion" hidden>
+                    Reset Frame
+                  </button>
+                </div>
+                <p class="upload-status" id="upload-status-reunion" aria-live="polite"></p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. AUDIOBOOK LISTENING STUDIO ("Rumbling of the Chariot Wheels", 1923)
+         ================================================================ -->
+    <section class="section section-parchment" id="studio" aria-labelledby="studio-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Listening &amp; Reading Room</p>
+          <h2 id="studio-heading" class="section-title">Audiobook Listening Studio</h2>
+          <p class="section-lead">
+            <strong><em>Rumbling of the Chariot Wheels</em> (1923)</strong> &mdash; Isaac Jenkins Mikell&rsquo;s published memoir of Edisto Island.
+            Load local MP3 chapters to listen with large controls, read the public-domain book online, or use the Read Aloud voice studio below.
+          </p>
+        </header>
+
+        <div class="studio-grid">
+          <!-- Left Column: Local MP3 Chapter Player -->
+          <div class="studio-card studio-card-mahogany reveal">
+            <div class="studio-card-header">
+              <span class="studio-badge">MP3 Chapter Player</span>
+              <h3>Play Local Audiobook Chapters</h3>
+              <p>Select one or more MP3 chapter files from your device to listen with comfortable, large-button controls.</p>
+            </div>
+
+            <div class="chapter-upload-bar">
+              <label class="btn btn-gold">
+                <span>+ Load MP3 Chapter(s)</span>
+                <input
+                  type="file"
+                  id="audiobook-file-input"
+                  accept="audio/*"
+                  multiple
+                  class="sr-only"
+                />
+              </label>
+              <a
+                href="https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp82442"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light"
+              >
+                Read Free Online (UPenn) &#8599;
+              </a>
+            </div>
+
+            <div class="audiobook-now-playing" aria-live="polite">
+              <span class="now-playing-label">Current Chapter</span>
+              <strong id="audiobook-track-title">No chapter loaded yet &mdash; select MP3 files above</strong>
+            </div>
+
+            <div class="audiobook-scrubber-row">
+              <span id="audiobook-current-time" class="time-readout">0:00</span>
+              <input
+                type="range"
+                id="audiobook-progress"
+                min="0"
+                max="100"
+                value="0"
+                step="0.1"
+                aria-label="Audiobook chapter progress"
+                disabled
+              />
+              <span id="audiobook-duration" class="time-readout">0:00</span>
+            </div>
+
+            <div class="audiobook-controls">
+              <button type="button" class="btn btn-outline-light" id="ab-back-15" disabled>
+                &#8634; Back 15s
+              </button>
+              <button type="button" class="btn btn-gold btn-lg" id="ab-play-pause" disabled>
+                &#9654; Play Chapter
+              </button>
+              <button type="button" class="btn btn-outline-light" id="ab-fwd-15" disabled>
+                Forward 15s &#8635;
+              </button>
+            </div>
+
+            <div class="audiobook-speed-row" role="group" aria-label="Audiobook playback speed">
+              <span>Reading Pace:</span>
+              <button type="button" class="speed-pill" data-rate="0.85">0.85&times; Slower</button>
+              <button type="button" class="speed-pill is-active" data-rate="1">1.0&times; Normal</button>
+              <button type="button" class="speed-pill" data-rate="1.15">1.15&times; Brisk</button>
+            </div>
+
+            <ul class="chapter-list" id="audiobook-chapter-list" aria-label="Loaded audiobook chapters">
+              <li class="chapter-empty">Loaded MP3 chapters will appear here for one-tap switching.</li>
+            </ul>
+
+            <audio id="audiobook-audio" preload="metadata"></audio>
+          </div>
+
+          <!-- Right Column: Fallback Browser Read Aloud Studio -->
+          <div class="studio-card studio-card-parchment reveal">
+            <div class="studio-card-header">
+              <span class="studio-badge studio-badge-moss">Browser Read Aloud</span>
+              <h3>Natural Voice Reading Studio</h3>
+              <p>
+                No MP3 files handy? Listen immediately using your browser&rsquo;s built-in voice reader, with Natural and Neural voices sorted first.
+                You can also paste any passage from the online edition below.
+              </p>
+            </div>
+
+            <div class="tts-field">
+              <label for="tts-voice-select">Choose a Reading Voice (Natural / Neural voices first)</label>
+              <select id="tts-voice-select" class="form-select">
+                <option value="">Loading available voices&hellip;</option>
+              </select>
+            </div>
+
+            <div class="tts-field tts-rate-field">
+              <label for="tts-rate-slider">
+                Voice Speed: <strong id="tts-rate-value">0.95&times;</strong>
+              </label>
+              <input
+                type="range"
+                id="tts-rate-slider"
+                min="0.7"
+                max="1.3"
+                step="0.05"
+                value="0.95"
+              />
+            </div>
+
+            <div class="tts-field">
+              <label for="tts-passage">Passage to Read Aloud (editable &mdash; paste any chapter excerpt)</label>
+              <textarea id="tts-passage" rows="6" class="form-textarea">Rumbling of the Chariot Wheels, published in 1923, recounts nineteenth-century life on Edisto Island, South Carolina, and Peter's Point Plantation. For our family, reading these historical pages alongside our oral traditions and the South Carolina Archives helps illuminate the world lived in by Juno, later documented as Maria, and our great-grandfather, who grew up on the island and later received a documented pension signed by Isaac Jenkins Mikell. Open the free University of Pennsylvania online edition to read the full 1923 text or paste any section here to listen aloud.</textarea>
+            </div>
+
+            <div class="tts-controls">
+              <button type="button" class="btn btn-moss btn-lg" id="tts-play-btn">
+                &#9654; Read Aloud
+              </button>
+              <button type="button" class="btn btn-outline-dark" id="tts-pause-btn" disabled>
+                &#10074;&#10074; Pause
+              </button>
+              <button type="button" class="btn btn-outline-dark" id="tts-stop-btn" disabled>
+                &#9632; Stop
+              </button>
+            </div>
+
+            <p class="tts-status" id="tts-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. VERIFIED ARCHIVE & RESEARCH CARDS (All open in new tab)
+         ================================================================ -->
+    <section class="section section-parchment-deep" id="records" aria-labelledby="records-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Curated with Uncle Stephen&rsquo;s Research</p>
+          <h2 id="records-heading" class="section-title">Verified Archive &amp; Research Cards</h2>
+          <p class="section-lead">
+            Every external record below opens safely in a new browser tab so you never lose your place in this heritage archive.
+          </p>
+        </header>
+
+        <div class="records-grid">
+          <article class="record-card reveal">
+            <div class="record-source">University of Pennsylvania &bull; Online Books Page</div>
+            <h3>Rumbling of the Chariot Wheels (1923)</h3>
+            <p>
+              Free public-domain digital access to Isaac Jenkins Mikell&rsquo;s 1923 memoir describing Edisto Island and Peter&rsquo;s Point Plantation.
+            </p>
+            <a
+              href="https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp82442"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-moss record-link"
+            >
+              Open Public-Domain Book &#8599;
+            </a>
+          </article>
+
+          <article class="record-card reveal">
+            <div class="record-source">SC Department of Archives &amp; History</div>
+            <h3>SCDAH National Register File &amp; Photos (Peter&rsquo;s Point Plantation)</h3>
+            <p>
+              Official South Carolina National Register of Historic Places documentation, architectural history, and archival photographs of Peter&rsquo;s Point Plantation in Charleston County.
+            </p>
+            <a
+              href="http://www.nationalregister.sc.gov/charleston/S10817710058/index.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-moss record-link"
+            >
+              View SCDAH Register File &#8599;
+            </a>
+          </article>
+
+          <article class="record-card reveal">
+            <div class="record-source">Mother Jones &amp; Center for Public Integrity &bull; June 2024</div>
+            <h3>&ldquo;Blood and Soil&rdquo;</h3>
+            <p>
+              In-depth investigative reporting examining South Carolina land, lineage, and the lasting historical legacy of Southern plantation wealth and families.
+            </p>
+            <a
+              href="https://www.motherjones.com/politics/2024/06/blood-and-soil/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-moss record-link"
+            >
+              Read June 2024 Report &#8599;
+            </a>
+          </article>
+
+          <article class="record-card reveal">
+            <div class="record-source">Global Threads Manchester</div>
+            <h3>&ldquo;Edisto Island and McConnel and Kennedy&rdquo;</h3>
+            <p>
+              Transatlantic historical research tracing Sea Island cotton from Edisto Island plantations to Manchester&rsquo;s textile mills and the enslaved workers behind it.
+            </p>
+            <a
+              href="https://globalthreadsmcr.org/edisto-island-and-mcconnel-and-kennedy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-moss record-link"
+            >
+              Explore Global Threads &#8599;
+            </a>
+          </article>
+
+          <article class="record-card reveal">
+            <div class="record-source">USC South Caroliniana Library &bull; Manuscript Finding Aid (PDF)</div>
+            <h3>Townsend Mikell Papers</h3>
+            <p>
+              University of South Carolina archival finding aid detailing preserved correspondence, plantation records, and family papers connected to the Mikell family of Edisto Island.
+            </p>
+            <a
+              href="https://d2sw33r0wd4m0d.cloudfront.net/findingaids/scl/manuscripts/Townsend_Mikell_Papers.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-moss record-link"
+            >
+              Open Manuscript PDF &#8599;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-dedication">
+        Crafted with love for our grandmother &mdash; preserving Edisto Island, Peter&rsquo;s Point, Juno (Maria), our great-grandfather&rsquo;s legacy, and the generations who carry our story forward.
+      </p>
+      <p class="footer-credits">
+        Family Keepers: Jordan &bull; Justin &amp; Laura &bull; Uncle Stephen &bull; Both Mom&rsquo;s &amp; Dad&rsquo;s Families
+      </p>
+      <a href="#top" class="footer-top-link">Return to Top &#8593;</a>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       FULL-SCREEN ZOOMABLE LIGHTBOX VIEWER
+       ================================================================ -->
+  <div
+    class="lightbox"
+    id="photo-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <div class="lightbox-zoom-controls" role="group" aria-label="Image zoom controls">
+          <button type="button" class="btn btn-outline-light btn-sm" id="lb-zoom-out" aria-label="Zoom out">&minus; Zoom Out</button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="lb-zoom-reset" aria-label="Reset zoom">100%</button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="lb-zoom-in" aria-label="Zoom in">+ Zoom In</button>
+        </div>
+        <button type="button" class="btn btn-gold lightbox-close-btn" id="lb-close" aria-label="Close photo viewer">
+          &#10005; Close
+        </button>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous photograph">&#8249;</button>
+        <div class="lightbox-image-wrap" id="lightbox-image-wrap">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" id="lb-next" aria-label="Next photograph">&#8250;</button>
+      </div>
+
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       PERSISTENT DOCKED BACKGROUND JAZZ PLAYER ("Written In The Field")
+       Brass-and-Mahogany Bar fixed at bottom of screen
+       ================================================================ -->
+  <aside class="jazz-dock" id="jazz-dock" aria-label="Background Jazz Player: Written In The Field">
+    <div class="jazz-dock-inner container">
+      <!-- Track Identity -->
+      <div class="jazz-track-info">
+        <span class="jazz-emblem" aria-hidden="true">&#9835;</span>
+        <div class="jazz-titles">
+          <strong class="jazz-title">Written In The Field</strong>
+          <span class="jazz-subtitle" id="jazz-status-text">Background Lowcountry Jazz</span>
+        </div>
+      </div>
+
+      <!-- Primary Playback Controls (shown when MP3 is available) -->
+      <div class="jazz-controls-wrap" id="jazz-controls-wrap">
+        <button type="button" class="jazz-btn jazz-btn-play" id="jazz-play-btn" aria-label="Play Written In The Field">
+          <span id="jazz-play-icon" aria-hidden="true">&#9654;</span>
+          <span id="jazz-play-label">Play</span>
+        </button>
+
+        <button type="button" class="jazz-btn jazz-btn-loop" id="jazz-loop-btn" aria-pressed="true" title="Toggle continuous loop">
+          <span aria-hidden="true">&#10227;</span>
+          <span>Loop: On</span>
+        </button>
+
+        <div class="jazz-scrubber">
+          <span id="jazz-current-time" class="jazz-time">0:00</span>
+          <input
+            type="range"
+            id="jazz-progress"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+            aria-label="Audio progress"
+          />
+          <span id="jazz-duration" class="jazz-time">0:00</span>
+        </div>
+
+        <div class="jazz-volume">
+          <label for="jazz-volume-slider" class="jazz-vol-label" aria-label="Volume">&#128266;</label>
+          <input
+            type="range"
+            id="jazz-volume-slider"
+            min="0"
+            max="1"
+            step="0.02"
+            value="0.65"
+            aria-label="Audio volume"
+          />
+        </div>
+      </div>
+
+      <!-- Graceful Missing-MP3 Fallback Button -->
+      <div class="jazz-fallback-wrap" id="jazz-fallback-wrap" hidden>
+        <span class="jazz-fallback-note">Audio file not yet in <code>./assets/audio/</code></span>
+        <label class="btn btn-gold btn-sm jazz-load-label">
+          <span>Load Audio File</span>
+          <input
+            type="file"
+            id="jazz-file-input"
+            accept="audio/*"
+            class="sr-only"
+          />
+        </label>
+      </div>
+    </div>
+
+    <audio
+      id="jazz-audio"
+      src="./assets/audio/Written_In_The_Field.mp3"
+      preload="metadata"
+      loop
+    ></audio>
+  </aside>
+
+  <script src="./app.js"></script>
+</body>
+</html>
